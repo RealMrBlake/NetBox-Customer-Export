@@ -82,7 +82,6 @@ class ExportForm(forms.Form):
             ("locations", _("Location overview (connections between locations)")),
             ("locations_all", _("Cross-site location overview (all locations in one diagram)")),
             ("rack", _("Per rack")),
-            ("technician", _("Technician version (numbered connections + port list)")),
         ),
         initial=["site"],
         required=False,
@@ -95,10 +94,10 @@ class ExportForm(forms.Form):
             ("site", _("Per site")),
             ("location", _("Per location")),
         ),
-        initial=["all", "site"],
+        initial=[],
         required=False,
         widget=forms.CheckboxSelectMultiple,
-        label=_("Technician version"),
+        label=_("Technician version (numbered connections + port list)"),
     )
     topo_external = forms.BooleanField(
         required=False, initial=True, label=_("Show provider circuits and devices outside the scope")

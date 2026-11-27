@@ -6,7 +6,7 @@ class CustomerExportConfig(PluginConfig):
     name = "netbox_customer_export"
     verbose_name = _("Customer Export")
     description = _("Export customer documentation as PDF or Word")
-    version = "0.20.1"
+    version = "0.20.2"
     author = "Claude"
     base_url = "customer-export"
     min_version = "4.6.8"

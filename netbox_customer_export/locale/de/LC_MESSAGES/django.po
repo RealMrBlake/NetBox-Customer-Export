@@ -1597,5 +1597,5 @@ msgstr "Je Lokation"
 msgid "Location %(name)s (%(site)s)"
 msgstr "Lokation %(name)s (%(site)s)"
 
-msgid "Only used if “Technician version” is selected above. Each connection is numbered and listed with exact ports in a table."
-msgstr "Nur wirksam, wenn oben „Techniker-Version“ gewählt ist. Jede Verbindung wird nummeriert und mit genauen Ports in einer Tabelle aufgeführt."
+msgid "For third parties (other IT companies, electricians): each connection is numbered in the diagram and listed in a table with exact ports, cable and patch panels. Nothing selected = no technician version."
+msgstr "Für Dritte (andere IT-Firmen, Elektriker): Jede Verbindung wird im Diagramm nummeriert und in einer Tabelle mit genauen Ports, Kabel und Patchpanels aufgeführt. Nichts gewählt = keine Techniker-Version."
