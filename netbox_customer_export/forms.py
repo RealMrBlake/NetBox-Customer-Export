@@ -89,6 +89,17 @@ class ExportForm(forms.Form):
         widget=forms.CheckboxSelectMultiple,
         label=_("Scope"),
     )
+    topo_tech_per = forms.MultipleChoiceField(
+        choices=(
+            ("all", _("All in one diagram")),
+            ("site", _("Per site")),
+            ("location", _("Per location")),
+        ),
+        initial=["all", "site"],
+        required=False,
+        widget=forms.CheckboxSelectMultiple,
+        label=_("Technician version"),
+    )
     topo_external = forms.BooleanField(
         required=False, initial=True, label=_("Show provider circuits and devices outside the scope")
     )

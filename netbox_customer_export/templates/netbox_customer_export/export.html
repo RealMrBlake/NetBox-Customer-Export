@@ -177,6 +177,9 @@
           <div class="ce-label mt-0">{{ form.topo_scope.label }}</div>
           {% include 'netbox_customer_export/_pills.html' with field=form.topo_scope %}
           <div class="form-text mb-2">{% trans "“Location overview” shows all locations of a site and the cables between them, from the server room to the last sub-distribution. “Cross-site” combines all sites in one diagram to show how buildings and their locations are connected. “Per rack” shows each rack separately. Connected devices outside appear dashed." %}</div>
+          <div class="ce-label">{{ form.topo_tech_per.label }}</div>
+          {% include 'netbox_customer_export/_pills.html' with field=form.topo_tech_per %}
+          <div class="form-text mb-2">{% trans "Only used if “Technician version” is selected above. Each connection is numbered and listed with exact ports in a table." %}</div>
           <div class="ce-label">{{ form.topo_details.label }}</div>
           {% include 'netbox_customer_export/_pills.html' with field=form.topo_details %}
           <div class="ce-label">{% trans "More" %}</div>

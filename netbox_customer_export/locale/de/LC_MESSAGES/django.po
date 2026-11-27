@@ -1584,3 +1584,18 @@ msgstr "Über (Patchpanel)"
 
 msgid "Circuit"
 msgstr "Leitung"
+
+msgid "All in one diagram"
+msgstr "Alles in einem Diagramm"
+
+msgid "Per site"
+msgstr "Je Standort"
+
+msgid "Per location"
+msgstr "Je Lokation"
+
+msgid "Location %(name)s (%(site)s)"
+msgstr "Lokation %(name)s (%(site)s)"
+
+msgid "Only used if “Technician version” is selected above. Each connection is numbered and listed with exact ports in a table."
+msgstr "Nur wirksam, wenn oben „Techniker-Version“ gewählt ist. Jede Verbindung wird nummeriert und mit genauen Ports in einer Tabelle aufgeführt."
