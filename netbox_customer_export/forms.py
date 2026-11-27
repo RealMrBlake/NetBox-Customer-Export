@@ -82,6 +82,7 @@ class ExportForm(forms.Form):
             ("locations", _("Location overview (connections between locations)")),
             ("locations_all", _("Cross-site location overview (all locations in one diagram)")),
             ("rack", _("Per rack")),
+            ("technician", _("Technician version (numbered connections + port list)")),
         ),
         initial=["site"],
         required=False,

@@ -1554,3 +1554,33 @@ msgstr "Einstellungen"
 
 msgid "without location"
 msgstr "ohne Lokation"
+
+msgid "Technician version (numbered connections + port list)"
+msgstr "Techniker-Version (nummerierte Verbindungen + Portliste)"
+
+msgid "Technician version"
+msgstr "Techniker-Version"
+
+msgid "Connections – %(name)s"
+msgstr "Verbindungen – %(name)s"
+
+msgid "No."
+msgstr "Nr."
+
+msgid "Device A"
+msgstr "Gerät A"
+
+msgid "Port A"
+msgstr "Port A"
+
+msgid "Device B"
+msgstr "Gerät B"
+
+msgid "Port B"
+msgstr "Port B"
+
+msgid "Via (patch panel)"
+msgstr "Über (Patchpanel)"
+
+msgid "Circuit"
+msgstr "Leitung"
